@@ -1,0 +1,32 @@
+---
+description: Architecture patterns and project structure guidelines for unknown
+globs:
+alwaysApply: false
+---
+
+# Architecture Patterns
+
+## Project Structure
+
+**Type:** unknown
+**Architecture:** unknown
+
+**Detected Directories:**
+- `docs/` - Documentation
+- `src/` - Source code
+
+## Framework Patterns
+
+### Express Patterns
+
+- Use middleware for cross-cutting concerns
+- Implement proper error handling
+- Follow RESTful API design principles
+
+## File Organization
+
+
+**Tests:** none
+
+---
+**Generated based on:** Industry best practices

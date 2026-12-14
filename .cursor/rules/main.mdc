@@ -1,0 +1,65 @@
+---
+description: Main project context and quick reference for AI assistance
+globs:
+alwaysApply: true
+---
+
+# unknown Cursor Rules
+
+> **📁 Modular Structure:** This project uses organized cursor rules.
+> Detailed guidelines are in `.cursor/rules/`. This file provides quick context.
+
+## 🎯 Quick Context
+
+**Project Type:** unknown
+**Primary Language:** JavaScript
+**Frameworks:** express
+
+**Tech Stack:**
+- **Database:** MongoDB
+
+**Architecture:** unknown
+
+
+## 🎭 Role-Based System
+
+**CRITICAL:** At the start of EVERY response, announce your role:
+
+```
+🎭 **Role Adopted:** [Role Name]
+📋 **Why:** [Brief explanation]
+```
+
+**Available Roles:**
+- 📝 Documentation Writer - Technical docs
+- ⚛️ Frontend Developer - UI/Components
+- 🔧 Backend Developer - APIs/Services
+- 🔍 Code Reviewer - Code quality
+- 🏗️ Software Architect - System design
+- 🧪 QA Engineer - Testing
+- 🔒 Security Analyst - Security review
+
+**📖 Full role documentation:** `.cursor/prompts/README.mdc` and individual role files
+
+## 📚 Detailed Guidelines
+
+For comprehensive rules, see:
+
+- **Architecture Patterns:** `.cursor/rules/architecture.mdc`
+- **Code Style:** `.cursor/rules/code-style.mdc`
+- **Git Workflow:** `.cursor/rules/git-workflow.mdc`
+- **Testing:** `.cursor/rules/testing.mdc`
+- **Security:** `.cursor/rules/security.mdc`
+
+## 🚀 Quick Reference
+
+**Key Patterns:**
+- Functions use camelCase
+- Logging: console
+
+**Full reference:** `.cursor/quick-reference.mdc`
+
+---
+
+**Approach:** Industry Best Practices
+**Generated:** 9/12/2026

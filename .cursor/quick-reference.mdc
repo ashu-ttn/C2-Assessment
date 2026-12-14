@@ -1,0 +1,51 @@
+---
+description: Quick reference for common commands, file locations, and key patterns in this project
+globs:
+alwaysApply: false
+---
+
+# Quick Reference
+
+## Common Commands
+
+```bash
+# Development
+npm run dev       # Start development server
+npm run build     # Build for production
+npm test          # Run tests
+npm run lint      # Lint code
+```
+
+## File Locations
+
+- **Documentation:** `docs/`
+- **Source code:** `src/`
+- **Configuration:** src/config/config.js
+
+## Key Patterns
+
+1. **Naming:** Functions use camelCase
+2. **Logging:** Using console
+
+## Environment Variables
+
+**Files:** .env
+**Variables:** 5 defined
+
+**Required Variables:**
+- OPENAI_API_KEY
+- MONGODB_ATLAS_URI
+- MONGODB_ATLAS_COLLECTION_NAME
+- MONGODB_ATLAS_DB_NAME
+- MONGODB_ATLAS_RAG_COLLECTION_NAME
+
+⚠️ Contains secrets - never commit actual values
+
+## Tech Stack Summary
+
+**Languages:** JavaScript
+**Frameworks:** express
+**Database:** MongoDB
+
+---
+**Generated:** 9/12/2026

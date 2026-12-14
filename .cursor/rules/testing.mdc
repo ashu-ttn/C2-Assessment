@@ -1,0 +1,34 @@
+---
+description: Testing guidelines and patterns for unknown including test organization and coverage requirements
+globs:
+alwaysApply: false
+---
+
+# Testing Guidelines
+
+## Test Framework
+
+**Framework:** unknown
+**Test Files:** 0 detected
+**Coverage:** unknown
+
+## Test Organization
+
+**Location:** none
+
+## Test Patterns
+
+No specific patterns detected.
+
+## Requirements
+
+**Best Practices:**
+- Maintain minimum 80% code coverage for critical paths
+- Write tests for all new features
+- Test edge cases and error conditions
+- Use descriptive test names
+- Keep tests independent and isolated
+- Mock external dependencies
+
+---
+**Generated based on:** Industry best practices
